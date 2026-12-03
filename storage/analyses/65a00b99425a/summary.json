@@ -1,0 +1,234 @@
+{
+  "analysis_id": "65a00b99425a",
+  "aoi_id": "synthetic_demo",
+  "aoi_name": "SYNTHETIC DEMO — not real data",
+  "status": "completed",
+  "started_at": "2026-11-25T23:57:31+00:00",
+  "finished_at": "2026-11-25T23:57:33+00:00",
+  "periods": {
+    "before": "2018-01-01/2018-03-31",
+    "after": "2024-01-01/2024-03-31"
+  },
+  "scenes": {
+    "before": {
+      "id": "SYNTHETIC_BEFORE",
+      "datetime": "2018-02-15T08:40:00+00:00",
+      "processing_baseline": "02.06",
+      "cloud_cover": 0.0
+    },
+    "after": {
+      "id": "SYNTHETIC_AFTER",
+      "datetime": "2024-02-18T08:40:00+00:00",
+      "processing_baseline": "05.10",
+      "cloud_cover": 3.1
+    },
+    "sentinel1": {
+      "before": "SYNTHETIC_S1_BEFORE",
+      "after": "SYNTHETIC_S1_AFTER"
+    }
+  },
+  "aoi": {
+    "area_ha": 1152.0,
+    "valid_pct": 0.9922,
+    "changed_area_ha": 77.52,
+    "changed_pct": 0.06854,
+    "coastal_aoi": true
+  },
+  "by_type": {
+    "urban_expansion": {
+      "n_regions": 15,
+      "area_ha": 30.36,
+      "label_ar": "توسع عمراني"
+    },
+    "agri_to_urban": {
+      "n_regions": 3,
+      "area_ha": 21.12,
+      "label_ar": "تعدي على أرض زراعية"
+    },
+    "flooding": {
+      "n_regions": 1,
+      "area_ha": 11.58,
+      "label_ar": "غمر / فيضان (بعد مطر غزير)"
+    },
+    "coastal_erosion": {
+      "n_regions": 1,
+      "area_ha": 14.46,
+      "label_ar": "تآكل ساحلي"
+    }
+  },
+  "triage_counts": {
+    "green": 6,
+    "yellow": 13,
+    "red": 1
+  },
+  "review_queue": [
+    "65a00b99425a-r0002",
+    "65a00b99425a-r0005",
+    "65a00b99425a-r0012",
+    "65a00b99425a-r0015"
+  ],
+  "weather": {
+    "source": "synthetic",
+    "precip_total_mm": 41.0,
+    "precip_max_daily_mm": 23.5,
+    "rain_days_gt_10mm": 2,
+    "tmax_max_c": 38.2,
+    "heavy_rain_flag": true
+  },
+  "model": {
+    "version": "SYNTHETIC-DEMO (not a real model)",
+    "threshold": 0.5,
+    "temperature": 1.0,
+    "normalization": {
+      "mode": "pif",
+      "invariant_pixels_pct": 0.4
+    },
+    "ensemble_size": 1,
+    "mc_samples": 4,
+    "weights_sha256": null,
+    "water_model": "SYNTHETIC-DEMO",
+    "test_metrics": null
+  },
+  "triage_thresholds": {
+    "green_min_conf": 0.55,
+    "red_max_conf": 0.5,
+    "red_min_area_m2": 250000,
+    "yellow_sample_rate": 0.2,
+    "parcel_green_min_conf": 0.85,
+    "parcel_red_max_conf": 0.7,
+    "target_precision": 0.8
+  },
+  "index_rules": [
+    "water"
+  ],
+  "legend": [
+    {
+      "code": 1,
+      "key": "urban_expansion",
+      "label_ar": "توسع عمراني",
+      "color": [
+        230,
+        57,
+        70,
+        200
+      ]
+    },
+    {
+      "code": 2,
+      "key": "agri_to_urban",
+      "label_ar": "تعدي على أرض زراعية",
+      "color": [
+        255,
+        140,
+        0,
+        220
+      ]
+    },
+    {
+      "code": 3,
+      "key": "vegetation_loss",
+      "label_ar": "فقدان غطاء نباتي",
+      "color": [
+        205,
+        170,
+        60,
+        200
+      ]
+    },
+    {
+      "code": 4,
+      "key": "vegetation_gain",
+      "label_ar": "زيادة غطاء نباتي",
+      "color": [
+        56,
+        176,
+        0,
+        180
+      ]
+    },
+    {
+      "code": 5,
+      "key": "flooding",
+      "label_ar": "غمر / فيضان (بعد مطر غزير)",
+      "color": [
+        0,
+        119,
+        255,
+        210
+      ]
+    },
+    {
+      "code": 6,
+      "key": "coastal_erosion",
+      "label_ar": "تآكل ساحلي",
+      "color": [
+        138,
+        43,
+        226,
+        220
+      ]
+    },
+    {
+      "code": 7,
+      "key": "coastal_accretion",
+      "label_ar": "ترسيب ساحلي",
+      "color": [
+        0,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "code": 8,
+      "key": "burn_scar",
+      "label_ar": "حريق",
+      "color": [
+        60,
+        20,
+        20,
+        220
+      ]
+    },
+    {
+      "code": 9,
+      "key": "other_change",
+      "label_ar": "تغيير آخر",
+      "color": [
+        255,
+        255,
+        255,
+        170
+      ]
+    },
+    {
+      "code": 10,
+      "key": "new_water_body",
+      "label_ar": "مسطح مائي جديد",
+      "color": [
+        0,
+        180,
+        255,
+        200
+      ]
+    }
+  ],
+  "files": {
+    "summary.json": "summary.json",
+    "regions.geojson": "regions.geojson",
+    "bounds.json": "bounds.json",
+    "before.png": "before.png",
+    "after.png": "after.png",
+    "change_overlay.png": "change_overlay.png",
+    "prob_heatmap.png": "prob_heatmap.png",
+    "uncertainty.png": "uncertainty.png",
+    "change_prob.tif": "change_prob.tif",
+    "change_class.tif": "change_class.tif",
+    "uncertainty_std.tif": "uncertainty_std.tif",
+    "source.tif": "source.tif",
+    "ledger_record.json": "ledger_record.json",
+    "parcels.geojson": "parcels.geojson"
+  },
+  "synthetic_demo": true,
+  "ledger_hash": "7ef67b5c5e821cfd1dbf121920cffea005139b918e483fa4aa56e5c26d3846d3"
+}

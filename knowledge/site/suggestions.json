@@ -1,0 +1,32 @@
+{
+ "default": [
+  "What does EarthSignal do?",
+  "How do I create an account?",
+  "How do I analyze a region?",
+  "Who can benefit from this platform?"
+ ],
+ "/": [
+  "What is on the Dashboard?",
+  "What does 'Low confidence' mean?",
+  "How often is the data updated?"
+ ],
+ "/map": [
+  "How do I draw a region?",
+  "How do I choose the before and after images?",
+  "What do the buttons on the right do?",
+  "How do I get a PDF report?"
+ ],
+ "/changes": [
+  "How do I confirm or reject a detection?",
+  "How do I filter the changes list?",
+  "What does confidence mean?"
+ ],
+ "/notifications": [
+  "How will I know an analysis is done?"
+ ],
+ "/admin": [
+  "How do I upload an area file?",
+  "What is the review threshold?",
+  "How do I re-run the model?"
+ ]
+}

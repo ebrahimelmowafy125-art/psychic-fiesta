@@ -1,0 +1,276 @@
+{
+  "analysis_id": "751fef68514e",
+  "aoi_id": "new_capital",
+  "aoi_name": "العاصمة الإدارية الجديدة",
+  "status": "completed",
+  "started_at": "2026-11-26T00:02:03+00:00",
+  "finished_at": "2026-11-26T00:02:08+00:00",
+  "periods": {
+    "before": "2019-01-01/2019-03-31",
+    "after": "2026-01-01/2026-03-31"
+  },
+  "scenes": {
+    "before": {
+      "id": "S2A_MSIL2A_20190213T083041_R021_T36RUU_20201007T162234",
+      "datetime": "2019-02-13T08:30:41.024000+00:00",
+      "processing_baseline": "02.12",
+      "cloud_cover": 1.477888
+    },
+    "after": {
+      "id": "S2B_MSIL2A_20260211T082959_R021_T36RUU_20260211T124746",
+      "datetime": "2026-02-11T08:29:59.024000+00:00",
+      "processing_baseline": "05.12",
+      "cloud_cover": 0.024539
+    },
+    "sentinel1": {
+      "before": "S1B_IW_GRDH_1SDV_20190211T035155_20190211T035219_014893_01BCCD_rtc",
+      "after": "S1C_IW_GRDH_1SDV_20260210T035133_20260210T035209_006288_00CA38_rtc"
+    }
+  },
+  "aoi": {
+    "area_ha": 4380.1,
+    "valid_pct": 0.9968,
+    "changed_area_ha": 1809.12,
+    "changed_pct": 0.41456,
+    "coastal_aoi": false
+  },
+  "by_type": {
+    "urban_expansion": {
+      "n_regions": 41,
+      "area_ha": 1808.16,
+      "label_ar": "توسع عمراني"
+    },
+    "new_water_body": {
+      "n_regions": 1,
+      "area_ha": 0.96,
+      "label_ar": "مسطح مائي جديد"
+    }
+  },
+  "triage_counts": {
+    "green": 0,
+    "yellow": 1,
+    "red": 41
+  },
+  "review_queue": [
+    "751fef68514e-r0001",
+    "751fef68514e-r0002",
+    "751fef68514e-r0003",
+    "751fef68514e-r0004",
+    "751fef68514e-r0005",
+    "751fef68514e-r0006",
+    "751fef68514e-r0007",
+    "751fef68514e-r0008",
+    "751fef68514e-r0009",
+    "751fef68514e-r0010",
+    "751fef68514e-r0011",
+    "751fef68514e-r0012",
+    "751fef68514e-r0013",
+    "751fef68514e-r0014",
+    "751fef68514e-r0015",
+    "751fef68514e-r0016",
+    "751fef68514e-r0017",
+    "751fef68514e-r0018",
+    "751fef68514e-r0019",
+    "751fef68514e-r0020",
+    "751fef68514e-r0021",
+    "751fef68514e-r0022",
+    "751fef68514e-r0023",
+    "751fef68514e-r0024",
+    "751fef68514e-r0025",
+    "751fef68514e-r0026",
+    "751fef68514e-r0027",
+    "751fef68514e-r0028",
+    "751fef68514e-r0029",
+    "751fef68514e-r0030",
+    "751fef68514e-r0031",
+    "751fef68514e-r0032",
+    "751fef68514e-r0033",
+    "751fef68514e-r0034",
+    "751fef68514e-r0035",
+    "751fef68514e-r0036",
+    "751fef68514e-r0037",
+    "751fef68514e-r0038",
+    "751fef68514e-r0039",
+    "751fef68514e-r0040",
+    "751fef68514e-r0041",
+    "751fef68514e-r0042"
+  ],
+  "weather": {
+    "source": "open-meteo archive (ERA5)",
+    "window": "30 days before the after-image",
+    "start": "2026-01-12",
+    "end": "2026-02-11",
+    "precip_total_mm": 0.6,
+    "precip_max_daily_mm": 0.5,
+    "rain_days_gt_10mm": 0,
+    "tmax_max_c": 28.8,
+    "heavy_rain_flag": false
+  },
+  "model": {
+    "version": "earthsignal-cd-0.1.0-eg",
+    "threshold": 0.45,
+    "temperature": 1.1,
+    "normalization": {
+      "mode": "pif",
+      "invariant_pixels_pct": 0.4
+    },
+    "ensemble_size": 3,
+    "mc_samples": 4,
+    "weights_sha256": {
+      "cd_seed42.pt": "6041aff1ff22550e719dc87bb6074dcaa83272602d8c3dc1e39d9a721b0e7d8c",
+      "cd_seed0.pt": "c0d6c0e58f2a3f7611f34c59bee1e449fc67205ab3abba97c2110ee8343b02d3",
+      "cd_seed1.pt": "f2b6be27995e182bd15e873224fb7342f942663b225653f57694142367ce8ba3"
+    },
+    "water_model": "earthsignal-water-0.1.0",
+    "test_metrics": {
+      "precision": 0.493,
+      "recall": 0.5909,
+      "f1": 0.5375,
+      "iou": 0.3676,
+      "oa": 0.9475,
+      "kappa": 0.5099
+    }
+  },
+  "triage_thresholds": {
+    "green_min_conf": 0.98,
+    "red_max_conf": 0.5,
+    "red_min_area_m2": 250000,
+    "yellow_sample_rate": 0.2,
+    "parcel_green_min_conf": 0.85,
+    "parcel_red_max_conf": 0.7,
+    "target_precision": 0.85
+  },
+  "index_rules": [
+    "water"
+  ],
+  "legend": [
+    {
+      "code": 1,
+      "key": "urban_expansion",
+      "label_ar": "توسع عمراني",
+      "color": [
+        230,
+        57,
+        70,
+        200
+      ]
+    },
+    {
+      "code": 2,
+      "key": "agri_to_urban",
+      "label_ar": "تعدي على أرض زراعية",
+      "color": [
+        255,
+        140,
+        0,
+        220
+      ]
+    },
+    {
+      "code": 3,
+      "key": "vegetation_loss",
+      "label_ar": "فقدان غطاء نباتي",
+      "color": [
+        205,
+        170,
+        60,
+        200
+      ]
+    },
+    {
+      "code": 4,
+      "key": "vegetation_gain",
+      "label_ar": "زيادة غطاء نباتي",
+      "color": [
+        56,
+        176,
+        0,
+        180
+      ]
+    },
+    {
+      "code": 5,
+      "key": "flooding",
+      "label_ar": "غمر / فيضان (بعد مطر غزير)",
+      "color": [
+        0,
+        119,
+        255,
+        210
+      ]
+    },
+    {
+      "code": 6,
+      "key": "coastal_erosion",
+      "label_ar": "تآكل ساحلي",
+      "color": [
+        138,
+        43,
+        226,
+        220
+      ]
+    },
+    {
+      "code": 7,
+      "key": "coastal_accretion",
+      "label_ar": "ترسيب ساحلي",
+      "color": [
+        0,
+        200,
+        200,
+        200
+      ]
+    },
+    {
+      "code": 8,
+      "key": "burn_scar",
+      "label_ar": "حريق",
+      "color": [
+        60,
+        20,
+        20,
+        220
+      ]
+    },
+    {
+      "code": 9,
+      "key": "other_change",
+      "label_ar": "تغيير آخر",
+      "color": [
+        255,
+        255,
+        255,
+        170
+      ]
+    },
+    {
+      "code": 10,
+      "key": "new_water_body",
+      "label_ar": "مسطح مائي جديد",
+      "color": [
+        0,
+        180,
+        255,
+        200
+      ]
+    }
+  ],
+  "files": {
+    "summary.json": "summary.json",
+    "regions.geojson": "regions.geojson",
+    "bounds.json": "bounds.json",
+    "before.png": "before.png",
+    "after.png": "after.png",
+    "change_overlay.png": "change_overlay.png",
+    "prob_heatmap.png": "prob_heatmap.png",
+    "uncertainty.png": "uncertainty.png",
+    "change_prob.tif": "change_prob.tif",
+    "change_class.tif": "change_class.tif",
+    "uncertainty_std.tif": "uncertainty_std.tif",
+    "source.tif": "source.tif",
+    "ledger_record.json": "ledger_record.json",
+    "parcels.geojson": "parcels.geojson"
+  },
+  "synthetic_demo": false,
+  "ledger_hash": "df4b25423fca71e04d08565e591ddef28683dba2d1d2c8510e8b078d95b79da1"
+}

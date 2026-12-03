@@ -1,0 +1,221 @@
+{
+ "entries": [
+  {
+   "id": "what-is-earthsignal",
+   "title": "What is EarthSignal",
+   "category": "overview",
+   "summary": "EarthSignal is a web platform that detects land changes from satellite images. You choose a region, pick two Sentinel-2 satellite images taken on different dates, and an AI model compares them and outlines what changed (for example new construction or cleared land). Results appear on a 3D globe, in tables, as alerts and as a PDF report.",
+   "keywords_ar": [
+    "ايه هو الموقع",
+    "الموقع بيعمل ايه",
+    "ايرث سيجنال",
+    "مراقبة التغيير",
+    "صور الاقمار الصناعية",
+    "كشف التغيرات"
+   ],
+   "example_questions": [
+    "What does this website do?",
+    "What is EarthSignal?",
+    "الموقع ده بيعمل ايه؟",
+    "ايه فايدة EarthSignal؟"
+   ]
+  },
+  {
+   "id": "create-account",
+   "title": "How to create an account and sign in",
+   "category": "account",
+   "steps": [
+    "Open the sign-in screen.",
+    "Press 'Create an account'.",
+    "Type your full name, your email and a password of at least 8 characters, then type the password again.",
+    "Press 'Create account'. You are signed in straight away."
+   ],
+   "summary": "Creating an account is free and instant. To come back later, use 'Sign in' with the same email and password. Use 'Sign out' (the arrow icon in the top bar) when you finish on a shared computer. If you forget your password there is no self-service reset yet: ask an administrator.",
+   "keywords_ar": [
+    "انشاء حساب",
+    "حساب جديد",
+    "تسجيل",
+    "سجل",
+    "اسجل",
+    "Create account",
+    "Sign up",
+    "تسجيل الدخول",
+    "نسيت الباسورد",
+    "نسيت كلمة السر"
+   ],
+   "example_questions": [
+    "How do I create an account?",
+    "How do I sign up?",
+    "I forgot my password",
+    "ازاي اعمل حساب؟",
+    "ازاي اسجل في الموقع؟",
+    "نسيت الباسورد اعمل ايه؟"
+   ]
+  },
+  {
+   "id": "who-benefits",
+   "title": "Who benefits from EarthSignal and how",
+   "category": "overview",
+   "summary": "Typical users and what they get. Urban planning and local authorities: spot new buildings or land clearing that may be unplanned. Agriculture and land management: notice fields that were cleared or changed. Environmental agencies: follow changes along the coast, canals and wetlands. Researchers and students: study land-use change with free satellite data. Journalists and NGOs: back a story with before/after evidence. Insurers and disaster teams: compare an area before and after an event. EarthSignal points to places worth a closer look; a person should confirm important findings.",
+   "keywords_ar": [
+    "مين يستفيد",
+    "فايدة",
+    "استخدامات",
+    "بيفيد مين",
+    "التخطيط العمراني",
+    "الزراعة",
+    "البيئة",
+    "باحثين",
+    "تعديات",
+    "البناء المخالف"
+   ],
+   "example_questions": [
+    "Who can use this and what for?",
+    "How would a city planner benefit?",
+    "مين هيستفيد من الموقع؟",
+    "ازاي الموقع يفيد المزارعين؟",
+    "ممكن يكشف البناء المخالف؟"
+   ]
+  },
+  {
+   "id": "how-it-works",
+   "title": "How EarthSignal works, step by step",
+   "category": "overview",
+   "summary": "1) You choose or draw a region. 2) The app finds Sentinel-2 satellite images of that region and you pick a Before and an After image. 3) The AI model compares the two images and finds the areas that changed. 4) Each change gets an area and a confidence score. 5) Confident changes are accepted automatically; uncertain ones are marked Low confidence so you can check them and confirm or reject them yourself. 6) You see the changes on the Earth Map, in the Changes list, in Notifications, and in a PDF report.",
+   "keywords_ar": [
+    "بيشتغل ازاي",
+    "خطوات",
+    "مراحل",
+    "طريقة العمل",
+    "الفكرة",
+    "المسار"
+   ],
+   "example_questions": [
+    "How does it work?",
+    "What happens after I press Analyze?",
+    "الموقع بيشتغل ازاي؟",
+    "ايه اللي بيحصل بعد ما اضغط Analyze؟"
+   ]
+  },
+  {
+   "id": "data-source",
+   "title": "Where the satellite images come from",
+   "category": "overview",
+   "summary": "The images are Sentinel-2 Level-2A, a free satellite program of the European Copernicus mission. EarthSignal reads them through Microsoft Planetary Computer. Resolution is about 10 meters per pixel, and the satellites pass over the same place about every 5 days. The platform uses the three visible bands (red, green, blue).",
+   "keywords_ar": [
+    "مصدر الصور",
+    "سنتينل",
+    "Sentinel-2",
+    "كوبرنيكوس",
+    "دقة الصور",
+    "كل قد ايه الصور بتتحدث",
+    "10 متر"
+   ],
+   "example_questions": [
+    "Where do the images come from?",
+    "What is the image resolution?",
+    "How often are images updated?",
+    "الصور جاية منين؟",
+    "دقة الصور كام؟",
+    "الصور بتتحدث كل قد ايه؟"
+   ]
+  },
+  {
+   "id": "the-model",
+   "title": "The AI model behind the detection",
+   "category": "overview",
+   "summary": "The detector is a Siamese U-Net with a ResNet34 encoder: the same network reads the Before and After images and the difference between its features is decoded into a change map. The final model is an ensemble of three networks. On the OSCD test set it reached F1 about 0.57 (precision 0.59, recall 0.54). It was trained on other cities, so accuracy on the Nile Delta has not been measured yet. The confidence value is a score, not an exact probability. While no trained model is connected, the platform shows simulated detections and marks them clearly.",
+   "keywords_ar": [
+    "الموديل",
+    "الذكاء الاصطناعي",
+    "الدقة",
+    "F1",
+    "U-Net",
+    "شبكة عصبية",
+    "بيتعلم ازاي",
+    "نسبة الدقة"
+   ],
+   "example_questions": [
+    "What model is used?",
+    "How accurate is it?",
+    "What does confidence mean?",
+    "الموديل دقته كام؟",
+    "الموديل بيشتغل ازاي؟",
+    "يعني ايه Confidence؟"
+   ]
+  },
+  {
+   "id": "limitations",
+   "title": "What EarthSignal cannot do (limits)",
+   "category": "overview",
+   "summary": "It is not live: it compares two past satellite images, and new images arrive about every 5 days. Resolution is about 10 meters, so small objects such as a single car or a small house may not be visible. Clouds hide the ground. In farmland, normal crop cycles (planting and harvest) can look like changes, so compare the same season when possible. The model sees colour only (red, green, blue). Results are meant to point to places for a person to check, not to replace a field survey.",
+   "keywords_ar": [
+    "حدود",
+    "عيوب",
+    "ممنوع",
+    "مش بيعمل",
+    "لايف",
+    "مباشر",
+    "اخطاء",
+    "السحاب",
+    "المحاصيل",
+    "مش دقيق"
+   ],
+   "example_questions": [
+    "What are the limitations?",
+    "Can it show changes live?",
+    "Can it see a single building?",
+    "هل بيشوف لايف؟",
+    "ليه ساعات بيطلع تغيير غلط؟",
+    "هل بيشوف بيت صغير؟"
+   ]
+  },
+  {
+   "id": "roles",
+   "title": "Accounts and roles",
+   "category": "overview",
+   "summary": "Anyone can create a free account (Create account on the sign-in screen) and becomes a normal user. A normal user can do everything in the app: dive around the globe, draw and save regions, run analyses, look at the changes, confirm or reject low-confidence detections, use the tour, the presentation mode, the PDF report and the assistant. There is also an admin account that manages the platform (the Admin page: users, area files, thresholds, image pairs).",
+   "keywords_ar": [
+    "الصلاحيات",
+    "الادوار",
+    "يوزر",
+    "ادمن",
+    "admin",
+    "user",
+    "حساب",
+    "مين يقدر يعمل ايه",
+    "مش قادر افتح صفحة الادمن",
+    "صلاحية"
+   ],
+   "example_questions": [
+    "What can a normal user do?",
+    "What is the difference between user and admin?",
+    "Why can't I open the Admin page?",
+    "ايه الفرق بين اليوزر والأدمن؟",
+    "ليه مش قادر افتح صفحة الأدمن؟"
+   ]
+  },
+  {
+   "id": "monitored-zone",
+   "title": "The monitored zone and region size limits",
+   "category": "overview",
+   "summary": "The platform monitors the Nile Delta. A region you draw must be mostly inside the monitored zone (at least about 80% of it), and its size must be between 0.25 km² and 400 km² (about 20 x 20 km at most). Regions that are too small, too large or outside the Delta are rejected with a message.",
+   "keywords_ar": [
+    "حدود المنطقة",
+    "دلتا النيل",
+    "اقصى مساحة",
+    "اقل مساحة",
+    "كبيرة قوي",
+    "صغيرة قوي",
+    "برة الدلتا",
+    "400"
+   ],
+   "example_questions": [
+    "How big can a region be?",
+    "Can I draw outside the Nile Delta?",
+    "اكبر مساحة اقدر ارسمها كام؟",
+    "ينفع ارسم برة الدلتا؟"
+   ]
+  }
+ ]
+}

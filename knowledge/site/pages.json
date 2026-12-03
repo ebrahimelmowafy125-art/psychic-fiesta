@@ -1,0 +1,109 @@
+{
+ "entries": [
+  {
+   "id": "page-dashboard",
+   "title": "Dashboard page",
+   "category": "pages",
+   "summary": "The overview page: key totals, a chart of changes over time (by week of the later image), the split of changes by status (auto-accepted, low confidence, confirmed, rejected) and a timeline of processed scans. It is empty until at least one analysis has finished.",
+   "keywords_ar": [
+    "الداشبورد",
+    "لوحة المعلومات",
+    "احصائيات",
+    "الرسم البياني",
+    "الصفحة الرئيسية"
+   ],
+   "example_questions": [
+    "What is on the Dashboard?",
+    "الداشبورد فيها ايه؟"
+   ]
+  },
+  {
+   "id": "page-map",
+   "title": "Earth Map page (Mission control)",
+   "category": "pages",
+   "summary": "The main page: a 3D globe with satellite imagery. The left panel has three steps: 1 Region (dive into a place or draw your own), 2 Before / after images (choose dates and two satellite images, then Analyze changes), 3 Results (the changes, filters, compare, report). The dock on the right edge has camera and layer buttons (Present, Orbit, 3D/2D, Rotate, North, Tour, Terrain, Clouds, Buildings).",
+   "keywords_ar": [
+    "الخريطة",
+    "الكرة الارضية",
+    "Earth Map",
+    "الصفحة الاساسية",
+    "الكوكب",
+    "Mission control"
+   ],
+   "example_questions": [
+    "What can I do on the Earth Map?",
+    "الخريطة فيها ايه؟"
+   ]
+  },
+  {
+   "id": "page-changes",
+   "title": "Changes page",
+   "category": "pages",
+   "summary": "A table of every detected change with filters (status, scan, minimum confidence) and sortable columns such as area and confidence. Click a row to open the change detail page.",
+   "keywords_ar": [
+    "التغييرات",
+    "جدول",
+    "فلتر",
+    "ترتيب",
+    "قائمة التغييرات"
+   ],
+   "example_questions": [
+    "How do I filter the changes list?",
+    "ازاي افلتر التغييرات؟"
+   ]
+  },
+  {
+   "id": "page-change-detail",
+   "title": "Change detail page",
+   "category": "pages",
+   "summary": "Everything about one change: its location, area, confidence, status, the before and after images, and your Confirm / Reject buttons for detections that are not decided yet, and the history of decisions (who confirmed or rejected it, when, and any note).",
+   "keywords_ar": [
+    "تفاصيل التغيير",
+    "تغيير واحد",
+    "تاريخ المراجعة"
+   ],
+   "example_questions": [
+    "Where can I see who reviewed a change?",
+    "فين اشوف تفاصيل تغيير معين؟"
+   ]
+  },
+  {
+   "id": "page-notifications",
+   "title": "Notifications page and bell",
+   "category": "pages",
+   "summary": "Alerts such as a finished analysis or detected changes. The bell in the top bar shows unread notifications; the Notifications page lists all of them.",
+   "keywords_ar": [
+    "الاشعارات",
+    "الجرس",
+    "تنبيه",
+    "تنبيهات"
+   ],
+   "example_questions": [
+    "Where do I see alerts?",
+    "فين اشوف الاشعارات؟"
+   ]
+  },
+  {
+   "id": "page-admin",
+   "title": "Admin page (admins only)",
+   "category": "pages",
+   "summary": "Four tabs. Scans: register an image pair for a region and run or re-run the model, and see each scan's status or error. Areas: add an area from a GeoJSON file or replace a boundary. Thresholds: set the review threshold and minimum confidence. Users: add users and set their role.",
+   "keywords_ar": [
+    "الادمن",
+    "ادارة",
+    "المستخدمين",
+    "العتبات",
+    "رفع منطقة",
+    "Scans",
+    "Areas",
+    "Thresholds",
+    "Users"
+   ],
+   "example_questions": [
+    "What can the admin do?",
+    "What is on the Admin page?",
+    "الأدمن يقدر يعمل ايه؟"
+   ]
+  }
+ ]
+}

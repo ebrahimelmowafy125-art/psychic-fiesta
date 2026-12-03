@@ -1,0 +1,181 @@
+{
+ "entries": [
+  {
+   "id": "faq-no-scenes",
+   "title": "No satellite images found for my dates",
+   "category": "troubleshooting",
+   "summary": "Try a wider date range (From/To), raise 'Max cloud cover', or check that your region is not at the very edge of a satellite pass. Sentinel-2 revisits every ~5 days and clouds can hide some passes.",
+   "keywords_ar": [
+    "مفيش صور",
+    "مش لاقي صور",
+    "No scenes",
+    "السحاب كتير",
+    "التواريخ"
+   ],
+   "example_questions": [
+    "Why are no images found?",
+    "ليه مش لاقي صور؟"
+   ]
+  },
+  {
+   "id": "faq-analysis-failed",
+   "title": "My analysis failed",
+   "category": "troubleshooting",
+   "summary": "An admin can open Admin > Scans to read the error of the failed scan. Common reasons: the model service is not running or not reachable, the image files could not be found, or the images could not be downloaded (internet problem). After fixing the cause, press Re-run on that scan.",
+   "keywords_ar": [
+    "فشل التحليل",
+    "Failed",
+    "خطأ",
+    "error",
+    "التحليل واقف",
+    "مش شغال"
+   ],
+   "example_questions": [
+    "Why did my scan fail?",
+    "التحليل فشل ليه؟"
+   ]
+  },
+  {
+   "id": "faq-cant-draw",
+   "title": "I cannot draw a region",
+   "category": "troubleshooting",
+   "summary": "Two common reasons: you are zoomed out too far (zoom in closer until the app allows drawing), or you did not press 'Draw a region on the map' first. Also make sure you are signed in.",
+   "keywords_ar": [
+    "مش بيرسم",
+    "مش قادر ارسم",
+    "الرسم مش شغال",
+    "قرب",
+    "zoom",
+    "ازاي ارسم"
+   ],
+   "example_questions": [
+    "Why can't I draw a rectangle?",
+    "ليه مش بيرسم المستطيل؟"
+   ]
+  },
+  {
+   "id": "faq-region-rejected",
+   "title": "My region was rejected",
+   "category": "troubleshooting",
+   "summary": "The region must be between 0.25 km² and 400 km² (about 20 x 20 km) and mostly inside the Nile Delta monitored zone. Draw a smaller or larger rectangle, or move it inside the Delta. The message tells you which rule failed.",
+   "keywords_ar": [
+    "المنطقة مرفوضة",
+    "كبيرة جدا",
+    "صغيرة جدا",
+    "برة الدلتا",
+    "too large",
+    "too small"
+   ],
+   "example_questions": [
+    "Why is my region too large?",
+    "ليه المنطقة اتقفلت؟"
+   ]
+  },
+  {
+   "id": "faq-blank-earth",
+   "title": "The globe is blank or has no satellite imagery",
+   "category": "troubleshooting",
+   "summary": "The imagery is downloaded from the internet. A message at the bottom of the map appears when tiles do not load. Check your internet connection, turn off a VPN or ad-blocker for the site, and reload the page (Ctrl+Shift+R).",
+   "keywords_ar": [
+    "الكوكب اسود",
+    "مفيش صور",
+    "الخريطة فاضية",
+    "شاشة سودا",
+    "النت",
+    "VPN"
+   ],
+   "example_questions": [
+    "Why is the map black?",
+    "ليه الخريطة فاضية؟"
+   ]
+  },
+  {
+   "id": "faq-no-changes",
+   "title": "The analysis finished but no changes appear",
+   "category": "troubleshooting",
+   "summary": "Possible reasons: nothing really changed between the two dates, the dates are too close together, or 'Minimum confidence' on the map is hiding weak detections (lower it). Also check that the detections are not simulated. A larger gap between Before and After usually shows more change.",
+   "keywords_ar": [
+    "مفيش تغييرات",
+    "النتيجة فاضية",
+    "مطلعش حاجة",
+    "صفر تغييرات"
+   ],
+   "example_questions": [
+    "Why are there no changes?",
+    "ليه مطلعش ولا تغيير؟"
+   ]
+  },
+  {
+   "id": "faq-false-changes",
+   "title": "Why do I see changes that are not real?",
+   "category": "troubleshooting",
+   "summary": "In farmland, planting and harvest look like change; clouds, haze, shadows and different seasons also cause false detections. Compare the same season of two different years, keep cloud cover low, and reject wrong detections when you check them.",
+   "keywords_ar": [
+    "تغيير غلط",
+    "نتايج غلط",
+    "محاصيل",
+    "موسم",
+    "ظل",
+    "مش حقيقي",
+    "false positive"
+   ],
+   "example_questions": [
+    "Why are some detections wrong?",
+    "ليه في تغييرات مش حقيقية؟"
+   ]
+  },
+  {
+   "id": "faq-report-disabled",
+   "title": "The report button is disabled",
+   "category": "troubleshooting",
+   "summary": "The PDF report needs a finished analysis. Select a region, wait until the analysis shows as done, then choose it under 'Analysis' in 3 Results.",
+   "keywords_ar": [
+    "التقرير مش شغال",
+    "زرار التقرير رمادي",
+    "Download report"
+   ],
+   "example_questions": [
+    "Why can't I download the report?",
+    "ليه مش قادر انزل التقرير؟"
+   ]
+  },
+  {
+   "id": "faq-how-often",
+   "title": "How often is the data updated, and is it live?",
+   "category": "troubleshooting",
+   "summary": "It is not live. A new Sentinel-2 image of the same place arrives about every 5 days (clouds can delay a usable one). EarthSignal compares two existing images, so it shows changes that already happened between those dates.",
+   "keywords_ar": [
+    "كل قد ايه",
+    "لايف",
+    "مباشر",
+    "تحديث",
+    "5 ايام",
+    "حالي"
+   ],
+   "example_questions": [
+    "Is it real time?",
+    "How often are the images updated?",
+    "هل الصور لايف؟",
+    "كل قد ايه بتتحدث؟"
+   ]
+  },
+  {
+   "id": "faq-accuracy",
+   "title": "How accurate are the results?",
+   "category": "troubleshooting",
+   "summary": "On the public OSCD test cities the model reached F1 about 0.57. Accuracy on the Nile Delta is not measured yet, because the model was trained elsewhere. Treat results as pointers for a person to verify, especially for important decisions.",
+   "keywords_ar": [
+    "الدقة",
+    "دقيق",
+    "اعتمد عليه",
+    "موثوق",
+    "نسبة الخطأ"
+   ],
+   "example_questions": [
+    "Can I trust the results?",
+    "How accurate is it?",
+    "هل اقدر اعتمد على النتايج؟"
+   ]
+  }
+ ]
+}

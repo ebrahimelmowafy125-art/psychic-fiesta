@@ -1,0 +1,426 @@
+{
+ "entries": [
+  {
+   "id": "howto-dive",
+   "title": "How to dive into a place from orbit",
+   "category": "map",
+   "steps": [
+    "Open Earth Map.",
+    "In the left panel, under 1 Region, find 'Dive into…'.",
+    "Click a place (for example New Damietta or Port Said).",
+    "The camera turns the globe, falls through the atmosphere and lands over the place."
+   ],
+   "summary": "Use the 'Dive into…' list to fly from space down to a place with a cinematic descent. Click or drag on the map to take control at any time.",
+   "keywords_ar": [
+    "دايف",
+    "انزل",
+    "اروح مكان",
+    "النزول",
+    "تنقل",
+    "اختار مكان"
+   ],
+   "example_questions": [
+    "How do I go to a specific city?",
+    "What is Dive in?",
+    "ازاي انزل على مكان معين؟",
+    "ايه هو Dive؟"
+   ]
+  },
+  {
+   "id": "howto-pick-spot",
+   "title": "How to jump to any spot on the globe",
+   "category": "map",
+   "steps": [
+    "On Earth Map, under 1 Region, press 'Pick any spot on the globe'.",
+    "Click anywhere on the planet.",
+    "The camera dives straight to that spot."
+   ],
+   "summary": "'Pick any spot on the globe' lets you click any point of the planet and dive to it.",
+   "keywords_ar": [
+    "اي مكان",
+    "اختار نقطة",
+    "اضغط على الكرة",
+    "مكان معين على الكوكب"
+   ],
+   "example_questions": [
+    "Can I choose any location?",
+    "ينفع اروح لاي مكان على الكرة؟"
+   ]
+  },
+  {
+   "id": "howto-draw-region",
+   "title": "How to draw and save a region",
+   "category": "map",
+   "steps": [
+    "Dive to the area you care about and zoom in until it fills the screen (the app asks you to zoom in if you are too far).",
+    "Press 'Draw a region on the map'.",
+    "Drag a rectangle over the area.",
+    "Type a name in the form and press 'Save region'."
+   ],
+   "summary": "Regions are rectangles you drag on the map. The form shows the area in km² and tells you if it is too big (max 400 km², about 20 x 20 km) or too small (min 0.25 km²). The region must be mostly inside the Nile Delta.",
+   "keywords_ar": [
+    "ارسم منطقة",
+    "مستطيل",
+    "احفظ منطقة",
+    "مربع",
+    "اختار ارض",
+    "رسم",
+    "اضيف منطقة"
+   ],
+   "example_questions": [
+    "How do I draw a region?",
+    "How do I select my land?",
+    "ازاي ارسم مستطيل على الخريطة؟",
+    "ازاي احدد ارض معينة؟"
+   ]
+  },
+  {
+   "id": "howto-analyze",
+   "title": "How to run an analysis (find the changes)",
+   "category": "map",
+   "steps": [
+    "Select your region in the left panel.",
+    "Under 2 Before / after images, set the dates (From, To) and the maximum cloud cover.",
+    "The app lists the Sentinel-2 images it found. Choose one as Before and a newer one as After (by default the newest is After and one about 5+ days older is Before).",
+    "Press 'Analyze changes'.",
+    "Wait for the progress to finish; the results appear under 3 Results."
+   ],
+   "summary": "An analysis compares two satellite images of the same region. The Before image must be older than the After image. A gap of several weeks or more shows real change better than a few days. Lower cloud cover gives cleaner results.",
+   "keywords_ar": [
+    "حلل",
+    "تحليل",
+    "Analyze",
+    "قارن صورتين",
+    "اختار التواريخ",
+    "before after",
+    "اشغل الموديل",
+    "ابدأ التحليل"
+   ],
+   "example_questions": [
+    "How do I analyze a region?",
+    "How do I choose the before and after images?",
+    "ازاي اعمل تحليل لمنطقة؟",
+    "ازاي اختار الصورتين؟"
+   ]
+  },
+  {
+   "id": "howto-read-results",
+   "title": "How to read the results",
+   "category": "map",
+   "steps": [
+    "Open 3 Results and choose the analysis.",
+    "Changes appear on the globe as coloured 3D columns and outlines.",
+    "Click one to see its area, confidence and status.",
+    "Use 'Minimum confidence' to hide weaker detections."
+   ],
+   "summary": "Each change has an area (m² or hectares), a confidence (how sure the model is) and a status: Auto-accepted (confident), Low confidence (the model is unsure, so please check it), Confirmed or Rejected (decided by a person). 'Image on the map' can show the After or Before image on the globe.",
+   "keywords_ar": [
+    "النتايج",
+    "فهم النتيجة",
+    "الالوان",
+    "الاعمدة",
+    "نسبة الثقة",
+    "المساحة",
+    "حالة التغيير"
+   ],
+   "example_questions": [
+    "What do the colours mean?",
+    "How do I read the results?",
+    "ايه معنى الالوان في النتيجة؟",
+    "ازاي اقرا النتايج؟"
+   ]
+  },
+  {
+   "id": "howto-compare",
+   "title": "How to compare before and after",
+   "category": "map",
+   "steps": [
+    "In 3 Results press 'Compare before / after'.",
+    "Drag the handle left and right to reveal each image.",
+    "Click a change to focus the comparison on it."
+   ],
+   "summary": "The compare view shows the Before and After images with a slider, with the detected changes outlined, so you can judge a change with your own eyes.",
+   "keywords_ar": [
+    "مقارنة",
+    "قبل وبعد",
+    "السلايدر",
+    "قارن",
+    "شوف الفرق"
+   ],
+   "example_questions": [
+    "How can I see the before and after side by side?",
+    "ازاي اقارن الصورة قبل وبعد؟"
+   ]
+  },
+  {
+   "id": "howto-tour",
+   "title": "What the Tour button does",
+   "category": "map",
+   "steps": [
+    "Choose an analysis that has changes.",
+    "Press 'Tour' in the dock on the right.",
+    "The camera flies to each change in turn and opens its details with a before/after slider.",
+    "Press 'Stop' to end it."
+   ],
+   "summary": "Tour is an automatic fly-through of the detected changes of the selected analysis, starting with the low-confidence ones. It is disabled when there are no visible changes.",
+   "keywords_ar": [
+    "تور",
+    "جولة",
+    "Tour",
+    "يلف على التغييرات",
+    "زرار tour"
+   ],
+   "example_questions": [
+    "What does the Tour button do?",
+    "زرار Tour بيعمل ايه؟"
+   ]
+  },
+  {
+   "id": "howto-present",
+   "title": "How to use Presentation mode",
+   "category": "map",
+   "steps": [
+    "Select a region that already has a finished analysis.",
+    "Press 'Present' at the top of the dock on the right.",
+    "Watch the scripted demo: orbit, dive into the region, before/after, the biggest changes, the report, thank you.",
+    "Press the right arrow or Space to skip a step, the speaker icon to mute narration, Esc to exit."
+   ],
+   "summary": "Presentation mode runs an automatic demo with captions and a spoken narration (English), hiding the working controls. It needs a region with a finished analysis to show the full story.",
+   "keywords_ar": [
+    "وضع العرض",
+    "برزنتيشن",
+    "Present",
+    "عرض تقديمي",
+    "الصوت",
+    "التعليق الصوتي",
+    "شغل العرض"
+   ],
+   "example_questions": [
+    "What is Present mode?",
+    "How do I stop the presentation?",
+    "ازاي اشغل وضع العرض؟",
+    "ازاي اكتم الصوت؟"
+   ]
+  },
+  {
+   "id": "howto-report",
+   "title": "How to download the PDF report",
+   "category": "map",
+   "steps": [
+    "Select a region and an analysis that has finished.",
+    "In 3 Results press 'Download report (PDF)'."
+   ],
+   "summary": "The PDF report contains a summary (number of changes, total changed area, average confidence), the region and image dates, the Before and After images, a map with the numbered changes, and a table of every change. It is available only for finished analyses. If the detections are simulated, the report says so.",
+   "keywords_ar": [
+    "تقرير",
+    "PDF",
+    "حمل التقرير",
+    "نزل تقرير",
+    "طباعة",
+    "تصدير"
+   ],
+   "example_questions": [
+    "How do I get a report?",
+    "What is inside the report?",
+    "ازاي احمل تقرير؟",
+    "التقرير فيه ايه؟"
+   ]
+  },
+  {
+   "id": "howto-layers",
+   "title": "Camera and layer buttons (dock on the right)",
+   "category": "map",
+   "summary": "Present: demo mode. Orbit: fly back to the full-planet view. 3D / 2D: tilt the camera. Rotate: orbit slowly around the view. North: point north again. Tour: fly through the changes. Terrain: 3D relief. Clouds: live clouds from NASA (yesterday); they fade out when you get close. Buildings: 3D buildings from OpenStreetMap.",
+   "keywords_ar": [
+    "الازرار",
+    "زراير",
+    "الدوك",
+    "Terrain",
+    "Clouds",
+    "Buildings",
+    "السحاب",
+    "المباني",
+    "تضاريس",
+    "الشريط الجانبي"
+   ],
+   "example_questions": [
+    "What are the buttons on the right side?",
+    "How do I turn off the clouds?",
+    "ايه الازرار اللي على اليمين؟",
+    "ازاي اقفل السحاب؟"
+   ]
+  },
+  {
+   "id": "howto-review-change",
+   "title": "How to confirm or reject a low-confidence detection",
+   "category": "changes",
+   "steps": [
+    "Open 'Changes' in the sidebar (or click a detection on the Earth Map).",
+    "Open a detection marked Low confidence.",
+    "Compare its before and after images.",
+    "Press Confirm if the change is real, or Reject if it is not (for example a shadow or a crop cycle). A note is optional."
+   ],
+   "summary": "The model marks detections it is unsure about as Low confidence. You decide: Confirm makes it a confirmed change and raises an alert; Reject hides it from the map by default and excludes it from totals and the report. Every decision is saved with the name and the time.",
+   "keywords_ar": [
+    "راجع",
+    "اقبل",
+    "ارفض",
+    "تاكيد",
+    "رفض",
+    "Confirm",
+    "Reject",
+    "ثقة قليلة",
+    "Low confidence",
+    "اتاكد من تغيير"
+   ],
+   "example_questions": [
+    "How do I confirm or reject a change?",
+    "What happens when I reject a detection?",
+    "What should I do with low confidence detections?",
+    "ازاي اأكد او ارفض تغيير؟",
+    "اعمل ايه في التغييرات اللي ثقتها قليلة؟"
+   ]
+  },
+  {
+   "id": "howto-filter-changes",
+   "title": "How to filter and sort the changes list",
+   "category": "changes",
+   "steps": [
+    "Open 'Changes' in the sidebar.",
+    "Use the Status, Scan and Min confidence filters at the top.",
+    "Click a column title to sort (for example by area or confidence).",
+    "Click a row to open its details."
+   ],
+   "summary": "The Changes page lists detections across all analyses and lets you narrow them by status, scan and minimum confidence.",
+   "keywords_ar": [
+    "فلتر",
+    "رتب",
+    "ابحث في التغييرات",
+    "الاكبر مساحة",
+    "الاعلى ثقة"
+   ],
+   "example_questions": [
+    "How do I find the biggest changes?",
+    "ازاي الاقي اكبر تغيير؟"
+   ]
+  },
+  {
+   "id": "howto-notifications",
+   "title": "How notifications work",
+   "category": "notifications",
+   "summary": "You get a notification when an analysis finishes and when changes need attention. The bell in the top bar shows how many are unread; open the Notifications page to read and mark them as read.",
+   "keywords_ar": [
+    "اشعار",
+    "اشعارات",
+    "جرس",
+    "تنبيه لما التحليل يخلص"
+   ],
+   "example_questions": [
+    "How will I know the analysis is done?",
+    "هعرف ازاي ان التحليل خلص؟"
+   ]
+  },
+  {
+   "id": "howto-admin-upload-area",
+   "title": "Admin: add an area from a GeoJSON file or replace a boundary",
+   "category": "admin",
+   "audience": [
+    "admin"
+   ],
+   "steps": [
+    "Open Admin and choose the 'Areas' tab.",
+    "Type a name and choose a .geojson file (Polygon, MultiPolygon, Feature or FeatureCollection in lon/lat).",
+    "Press 'Upload area'.",
+    "To improve the Nile Delta outline, use 'Replace boundary' on its row."
+   ],
+   "summary": "Uploading a precise GeoJSON is an alternative to drawing a rectangle. The same rules apply: between 0.25 and 400 km² and mostly inside the monitored zone.",
+   "keywords_ar": [
+    "ارفع منطقة",
+    "geojson",
+    "حدود الدلتا",
+    "استبدل الحدود",
+    "Upload area"
+   ],
+   "example_questions": [
+    "How do I upload an area file?",
+    "ازاي ارفع ملف geojson؟"
+   ]
+  },
+  {
+   "id": "howto-admin-register-scan",
+   "title": "Admin: register an image pair manually",
+   "category": "admin",
+   "audience": [
+    "admin"
+   ],
+   "steps": [
+    "Open Admin and choose the 'Scans' tab.",
+    "Pick the region and the Before and After dates.",
+    "Optional: type the Before and After image paths, relative to the images folder of the backend (for example testpack/before.png).",
+    "Press 'Register scan', then 'Run model'."
+   ],
+   "summary": "Manual registration is for your own images (for example a test pair). The images must cover the region. The scan list shows each scan's status and any error, and lets you re-run the model.",
+   "keywords_ar": [
+    "سجل صور",
+    "scan",
+    "Register scan",
+    "Run model",
+    "Re-run",
+    "صور يدوي",
+    "مسار الصورة"
+   ],
+   "example_questions": [
+    "How do I use my own images?",
+    "How do I re-run the model?",
+    "ازاي استخدم صوري انا؟",
+    "ازاي اعيد تشغيل الموديل؟"
+   ]
+  },
+  {
+   "id": "howto-admin-thresholds",
+   "title": "Admin: confidence thresholds",
+   "category": "admin",
+   "audience": [
+    "admin"
+   ],
+   "summary": "Review threshold: detections below it are marked Low confidence; at or above it they become alerts automatically. Minimum confidence: detections below it are discarded. Minimum confidence must be lower than the review threshold. Changes apply to analyses processed from then on.",
+   "keywords_ar": [
+    "العتبة",
+    "threshold",
+    "review threshold",
+    "minimum confidence",
+    "حساسية",
+    "اضبط الحساسية"
+   ],
+   "example_questions": [
+    "What is the review threshold?",
+    "How do I make the system stricter?",
+    "ايه هو Review threshold؟"
+   ]
+  },
+  {
+   "id": "howto-admin-users",
+   "title": "Admin: add a user and choose a role",
+   "category": "admin",
+   "audience": [
+    "admin"
+   ],
+   "steps": [
+    "Open Admin and choose the 'Users' tab.",
+    "Fill in the name, email, password and role (user or admin).",
+    "Save."
+   ],
+   "summary": "Admins can also create accounts and choose the role (user or admin). Most people simply use Create account on the sign-in screen and become normal users.",
+   "keywords_ar": [
+    "اضيف مستخدم",
+    "يوزر",
+    "حساب جديد",
+    "اعطي صلاحية"
+   ],
+   "example_questions": [
+    "How do I add a user?",
+    "ازاي اضيف مستخدم؟"
+   ]
+  }
+ ]
+}

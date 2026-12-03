@@ -1,0 +1,885 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.7,
+              30.0
+            ],
+            [
+              31.716,
+              30.0
+            ],
+            [
+              31.716,
+              30.0125
+            ],
+            [
+              31.7,
+              30.0125
+            ],
+            [
+              31.7,
+              30.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P001",
+        "parcel_index": 1,
+        "valid_pct": 0.9986914053371968,
+        "change_pct": 0.334175675043287,
+        "confidence": 0.856852114200592,
+        "mean_std": 0.1258333921432495,
+        "area_m2": 2139700.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.7,
+              30.0125
+            ],
+            [
+              31.716,
+              30.0125
+            ],
+            [
+              31.716,
+              30.025
+            ],
+            [
+              31.7,
+              30.025
+            ],
+            [
+              31.7,
+              30.0125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P002",
+        "parcel_index": 2,
+        "valid_pct": 0.9987833980627954,
+        "change_pct": 0.4365425158116655,
+        "confidence": 0.8832920789718628,
+        "mean_std": 0.08762986212968826,
+        "area_m2": 2137100.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.7,
+              30.025
+            ],
+            [
+              31.716,
+              30.025
+            ],
+            [
+              31.716,
+              30.0375
+            ],
+            [
+              31.7,
+              30.0375
+            ],
+            [
+              31.7,
+              30.025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P003",
+        "parcel_index": 3,
+        "valid_pct": 0.9905991300687527,
+        "change_pct": 0.41680830972615673,
+        "confidence": 0.8554660081863403,
+        "mean_std": 0.11262638121843338,
+        "area_m2": 2138100.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.7,
+              30.0375
+            ],
+            [
+              31.716,
+              30.0375
+            ],
+            [
+              31.716,
+              30.05
+            ],
+            [
+              31.7,
+              30.05
+            ],
+            [
+              31.7,
+              30.0375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P004",
+        "parcel_index": 4,
+        "valid_pct": 1.0,
+        "change_pct": 0.4297010246572779,
+        "confidence": 0.7963213324546814,
+        "mean_std": 0.16702036559581757,
+        "area_m2": 2137300.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.716,
+              30.0
+            ],
+            [
+              31.732,
+              30.0
+            ],
+            [
+              31.732,
+              30.0125
+            ],
+            [
+              31.716,
+              30.0125
+            ],
+            [
+              31.716,
+              30.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P005",
+        "parcel_index": 5,
+        "valid_pct": 0.9892775202509716,
+        "change_pct": 0.2708727754638395,
+        "confidence": 0.8821293711662292,
+        "mean_std": 0.09872174263000488,
+        "area_m2": 2135700.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.716,
+              30.0125
+            ],
+            [
+              31.732,
+              30.0125
+            ],
+            [
+              31.732,
+              30.025
+            ],
+            [
+              31.716,
+              30.025
+            ],
+            [
+              31.716,
+              30.0125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P006",
+        "parcel_index": 6,
+        "valid_pct": 1.0,
+        "change_pct": 0.6848745385729639,
+        "confidence": 0.8618075251579285,
+        "mean_std": 0.11305707693099976,
+        "area_m2": 2140100.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.716,
+              30.025
+            ],
+            [
+              31.732,
+              30.025
+            ],
+            [
+              31.732,
+              30.0375
+            ],
+            [
+              31.716,
+              30.0375
+            ],
+            [
+              31.716,
+              30.025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P007",
+        "parcel_index": 7,
+        "valid_pct": 1.0,
+        "change_pct": 0.06570813038591233,
+        "confidence": 0.8770326972007751,
+        "mean_std": 0.1240801140666008,
+        "area_m2": 2135200.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.716,
+              30.0375
+            ],
+            [
+              31.732,
+              30.0375
+            ],
+            [
+              31.732,
+              30.05
+            ],
+            [
+              31.716,
+              30.05
+            ],
+            [
+              31.716,
+              30.0375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P008",
+        "parcel_index": 8,
+        "valid_pct": 0.9996260633822567,
+        "change_pct": 0.22164032544655382,
+        "confidence": 0.8599989414215088,
+        "mean_std": 0.1138031855225563,
+        "area_m2": 2139400.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.732,
+              30.0
+            ],
+            [
+              31.748,
+              30.0
+            ],
+            [
+              31.748,
+              30.0125
+            ],
+            [
+              31.732,
+              30.0125
+            ],
+            [
+              31.732,
+              30.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P009",
+        "parcel_index": 9,
+        "valid_pct": 0.9949020158084281,
+        "change_pct": 0.3963896201579541,
+        "confidence": 0.7605522274971008,
+        "mean_std": 0.18800698220729828,
+        "area_m2": 2138100.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.732,
+              30.0125
+            ],
+            [
+              31.748,
+              30.0125
+            ],
+            [
+              31.748,
+              30.025
+            ],
+            [
+              31.732,
+              30.025
+            ],
+            [
+              31.732,
+              30.0125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P010",
+        "parcel_index": 10,
+        "valid_pct": 0.9935435575933377,
+        "change_pct": 0.45550009417969484,
+        "confidence": 0.6979631185531616,
+        "mean_std": 0.28642988204956055,
+        "area_m2": 2137400.0,
+        "triage": "red",
+        "triage_reasons": [
+          "low_confidence"
+        ],
+        "review_required": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.732,
+              30.025
+            ],
+            [
+              31.748,
+              30.025
+            ],
+            [
+              31.748,
+              30.0375
+            ],
+            [
+              31.732,
+              30.0375
+            ],
+            [
+              31.732,
+              30.025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P011",
+        "parcel_index": 11,
+        "valid_pct": 0.998035730988682,
+        "change_pct": 0.7936738519212746,
+        "confidence": 0.8361803889274597,
+        "mean_std": 0.1217203438282013,
+        "area_m2": 2138200.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.732,
+              30.0375
+            ],
+            [
+              31.748,
+              30.0375
+            ],
+            [
+              31.748,
+              30.05
+            ],
+            [
+              31.732,
+              30.05
+            ],
+            [
+              31.732,
+              30.0375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P012",
+        "parcel_index": 12,
+        "valid_pct": 0.9965360670317839,
+        "change_pct": 0.4075813800554277,
+        "confidence": 0.8733682632446289,
+        "mean_std": 0.08995090425014496,
+        "area_m2": 2136300.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.748,
+              30.0
+            ],
+            [
+              31.764,
+              30.0
+            ],
+            [
+              31.764,
+              30.0125
+            ],
+            [
+              31.748,
+              30.0125
+            ],
+            [
+              31.748,
+              30.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P013",
+        "parcel_index": 13,
+        "valid_pct": 0.9968227268479581,
+        "change_pct": 0.48926596043873627,
+        "confidence": 0.8131920099258423,
+        "mean_std": 0.15622805058956146,
+        "area_m2": 2140200.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.748,
+              30.0125
+            ],
+            [
+              31.764,
+              30.0125
+            ],
+            [
+              31.764,
+              30.025
+            ],
+            [
+              31.748,
+              30.025
+            ],
+            [
+              31.748,
+              30.0125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P014",
+        "parcel_index": 14,
+        "valid_pct": 0.9998127165464931,
+        "change_pct": 0.4878711248478037,
+        "confidence": 0.7532910704612732,
+        "mean_std": 0.23233357071876526,
+        "area_m2": 2135800.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.748,
+              30.025
+            ],
+            [
+              31.764,
+              30.025
+            ],
+            [
+              31.764,
+              30.0375
+            ],
+            [
+              31.748,
+              30.0375
+            ],
+            [
+              31.748,
+              30.025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P015",
+        "parcel_index": 15,
+        "valid_pct": 0.9969153112731352,
+        "change_pct": 0.46624472573839665,
+        "confidence": 0.6613957285881042,
+        "mean_std": 0.33162885904312134,
+        "area_m2": 2139600.0,
+        "triage": "red",
+        "triage_reasons": [
+          "low_confidence"
+        ],
+        "review_required": true
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.748,
+              30.0375
+            ],
+            [
+              31.764,
+              30.0375
+            ],
+            [
+              31.764,
+              30.05
+            ],
+            [
+              31.748,
+              30.05
+            ],
+            [
+              31.748,
+              30.0375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P016",
+        "parcel_index": 16,
+        "valid_pct": 0.9999063407324155,
+        "change_pct": 0.3671318846009741,
+        "confidence": 0.804332971572876,
+        "mean_std": 0.16293971240520477,
+        "area_m2": 2135400.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.764,
+              30.0
+            ],
+            [
+              31.78,
+              30.0
+            ],
+            [
+              31.78,
+              30.0125
+            ],
+            [
+              31.764,
+              30.0125
+            ],
+            [
+              31.764,
+              30.0
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P017",
+        "parcel_index": 17,
+        "valid_pct": 1.0,
+        "change_pct": 0.21307868745026448,
+        "confidence": 0.8931009769439697,
+        "mean_std": 0.0813504233956337,
+        "area_m2": 2136300.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.764,
+              30.0125
+            ],
+            [
+              31.78,
+              30.0125
+            ],
+            [
+              31.78,
+              30.025
+            ],
+            [
+              31.764,
+              30.025
+            ],
+            [
+              31.764,
+              30.0125
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P018",
+        "parcel_index": 18,
+        "valid_pct": 0.9999532666604356,
+        "change_pct": 0.3934663737907183,
+        "confidence": 0.771719217300415,
+        "mean_std": 0.19877909123897552,
+        "area_m2": 2139800.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.764,
+              30.025
+            ],
+            [
+              31.78,
+              30.025
+            ],
+            [
+              31.78,
+              30.0375
+            ],
+            [
+              31.764,
+              30.0375
+            ],
+            [
+              31.764,
+              30.025
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P019",
+        "parcel_index": 19,
+        "valid_pct": 0.9850145171864756,
+        "change_pct": 0.43829038699248835,
+        "confidence": 0.742556095123291,
+        "mean_std": 0.22552873194217682,
+        "area_m2": 2135400.0,
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.764,
+              30.0375
+            ],
+            [
+              31.78,
+              30.0375
+            ],
+            [
+              31.78,
+              30.05
+            ],
+            [
+              31.764,
+              30.05
+            ],
+            [
+              31.764,
+              30.0375
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "parcel_id": "P020",
+        "parcel_index": 20,
+        "valid_pct": 0.9975695255900912,
+        "change_pct": 0.5506254978212998,
+        "confidence": 0.8661060929298401,
+        "mean_std": 0.09410226345062256,
+        "area_m2": 2139500.0,
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false
+      }
+    }
+  ]
+}

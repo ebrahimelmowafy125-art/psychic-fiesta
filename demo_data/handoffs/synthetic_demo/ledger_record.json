@@ -1,0 +1,92 @@
+{
+  "record_id": "7c1c1aeb-7340-4bd6-a7f0-f8c78b4c9503",
+  "kind": "analysis",
+  "created_at": "2026-11-25T23:57:33+00:00",
+  "payload": {
+    "analysis_id": "65a00b99425a",
+    "aoi_id": "synthetic_demo",
+    "aoi_geometry_sha256": "8b7efd1f3f61470e7d2cc8caddf224407e94c22401ac453752d9a03351978825",
+    "inputs": {
+      "before": {
+        "id": "SYNTHETIC_BEFORE",
+        "datetime": "2018-02-15T08:40:00+00:00",
+        "processing_baseline": "02.06",
+        "cloud_cover": 0.0
+      },
+      "after": {
+        "id": "SYNTHETIC_AFTER",
+        "datetime": "2024-02-18T08:40:00+00:00",
+        "processing_baseline": "05.10",
+        "cloud_cover": 3.1
+      },
+      "sentinel1": {
+        "before": "SYNTHETIC_S1_BEFORE",
+        "after": "SYNTHETIC_S1_AFTER"
+      }
+    },
+    "periods": {
+      "before": "2018-01-01/2018-03-31",
+      "after": "2024-01-01/2024-03-31"
+    },
+    "model": {
+      "version": "SYNTHETIC-DEMO (not a real model)",
+      "threshold": 0.5,
+      "temperature": 1.0,
+      "normalization": {
+        "mode": "pif",
+        "invariant_pixels_pct": 0.4
+      },
+      "ensemble_size": 1,
+      "mc_samples": 4,
+      "weights_sha256": null,
+      "water_model": "SYNTHETIC-DEMO",
+      "test_metrics": null
+    },
+    "outputs_sha256": {
+      "regions.geojson": "cd98c24eab97b77efd548889958d8a2c82d4b6a41ce96195030fde6f21fa39e7",
+      "bounds.json": "049f10887afa50ef6e4a0aa5d64ed1e2c585745a18ac1a653615f426796f0c9c",
+      "before.png": "c31871f60da6dceaadac62b55ff9194df9906ba5204e48f54e802bca5d000c2a",
+      "after.png": "b2974262e26c70a707e868e0f1664011e8353008d3b0fde12ebb5435bafb3a37",
+      "change_overlay.png": "26240bf04925c0bd133ae24b23917401579cccd687a67722a794c2a65fbaeb42",
+      "prob_heatmap.png": "47515f78cec6031c509054fcc08f5894d559311391055ae11f0e6765269a0281",
+      "uncertainty.png": "b877200fc5541205a25aadfb09897704fbf34e9467c27d71d12e2728916b50d5",
+      "change_prob.tif": "46c9a69ebc8ef6ba531de9310cc89a71ef1cbe7b1513bed6622fa783662f2b1d",
+      "change_class.tif": "d31ef012aa63c7a25314644b2010cd0c69b15079a023a7898088102437d8a82b",
+      "uncertainty_std.tif": "2e0c537061aa4c8c1385f73aec20cc41eecabe527088461b5c6030d34c3efb30",
+      "source.tif": "09498c42d3c87476ded261596d8640906380a537bd464d7f179098f6b2594d5e",
+      "parcels.geojson": "3f2ea5dbe5148ab53da60b573c389e4e7ed816180b3acd57520bf3aa6bc84064"
+    },
+    "result": {
+      "by_type": {
+        "urban_expansion": {
+          "n_regions": 15,
+          "area_ha": 30.36,
+          "label_ar": "توسع عمراني"
+        },
+        "agri_to_urban": {
+          "n_regions": 3,
+          "area_ha": 21.12,
+          "label_ar": "تعدي على أرض زراعية"
+        },
+        "flooding": {
+          "n_regions": 1,
+          "area_ha": 11.58,
+          "label_ar": "غمر / فيضان (بعد مطر غزير)"
+        },
+        "coastal_erosion": {
+          "n_regions": 1,
+          "area_ha": 14.46,
+          "label_ar": "تآكل ساحلي"
+        }
+      },
+      "triage_counts": {
+        "green": 6,
+        "yellow": 13,
+        "red": 1
+      },
+      "changed_area_ha": 77.52
+    }
+  },
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash": "7ef67b5c5e821cfd1dbf121920cffea005139b918e483fa4aa56e5c26d3846d3"
+}

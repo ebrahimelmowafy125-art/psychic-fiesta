@@ -1,0 +1,2095 @@
+{
+  "type": "FeatureCollection",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0001",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2460613,
+              30.0392448
+            ],
+            [
+              31.2460629,
+              30.0391546
+            ],
+            [
+              31.247307,
+              30.0391712
+            ],
+            [
+              31.2473054,
+              30.0392614
+            ],
+            [
+              31.2460613,
+              30.0392448
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0001",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 1200.0,
+        "area_ha": 0.12,
+        "mean_change_prob": 0.5343,
+        "confidence": 0.5343,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0792,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.5,
+          "votes": {
+            "spectral_indices": true,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "medium_confidence"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.246684,
+          30.039208
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0002",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2623009,
+              30.035671
+            ],
+            [
+              31.2623024,
+              30.0355808
+            ],
+            [
+              31.2621988,
+              30.0355794
+            ],
+            [
+              31.2622035,
+              30.0353088
+            ],
+            [
+              31.2620998,
+              30.0353074
+            ],
+            [
+              31.2621014,
+              30.0352172
+            ],
+            [
+              31.2622051,
+              30.0352186
+            ],
+            [
+              31.2622617,
+              30.0319712
+            ],
+            [
+              31.2625727,
+              30.0319753
+            ],
+            [
+              31.2625743,
+              30.0318851
+            ],
+            [
+              31.2627816,
+              30.0318879
+            ],
+            [
+              31.2627801,
+              30.0319781
+            ],
+            [
+              31.2690002,
+              30.0320601
+            ],
+            [
+              31.2689971,
+              30.0322405
+            ],
+            [
+              31.2691007,
+              30.0322419
+            ],
+            [
+              31.2690882,
+              30.0329635
+            ],
+            [
+              31.2689845,
+              30.0329621
+            ],
+            [
+              31.2689751,
+              30.0335034
+            ],
+            [
+              31.2690788,
+              30.0335047
+            ],
+            [
+              31.2690427,
+              30.0355794
+            ],
+            [
+              31.268939,
+              30.0355781
+            ],
+            [
+              31.2688322,
+              30.0357571
+            ],
+            [
+              31.2623009,
+              30.035671
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0002",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 269700.0,
+        "area_ha": 26.97,
+        "mean_change_prob": 0.9889,
+        "confidence": 0.9889,
+        "confidence_source": "model",
+        "uncertainty_std": 0.002,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.5,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": true
+          }
+        },
+        "triage": "red",
+        "triage_reasons": [
+          "large_change"
+        ],
+        "review_required": true,
+        "review_status": "pending",
+        "centroid": [
+          31.265642,
+          30.034361
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0003",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2428406,
+              30.0278336
+            ],
+            [
+              31.2428724,
+              30.0260295
+            ],
+            [
+              31.2429761,
+              30.0260309
+            ],
+            [
+              31.2429443,
+              30.027835
+            ],
+            [
+              31.2428406,
+              30.0278336
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0003",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 2000.0,
+        "area_ha": 0.2,
+        "mean_change_prob": 0.7039,
+        "confidence": 0.7039,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0485,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.242908,
+          30.026932
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0004",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2462615,
+              30.0278792
+            ],
+            [
+              31.2462933,
+              30.0260752
+            ],
+            [
+              31.2463969,
+              30.0260765
+            ],
+            [
+              31.2463652,
+              30.0278806
+            ],
+            [
+              31.2462615,
+              30.0278792
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0004",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 2000.0,
+        "area_ha": 0.2,
+        "mean_change_prob": 0.7469,
+        "confidence": 0.7469,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0573,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.246329,
+          30.026978
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0005",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.243185,
+              30.0259435
+            ],
+            [
+              31.2431866,
+              30.0258533
+            ],
+            [
+              31.2443269,
+              30.0258685
+            ],
+            [
+              31.2443253,
+              30.0259587
+            ],
+            [
+              31.243185,
+              30.0259435
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0005",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 1100.0,
+        "area_ha": 0.11,
+        "mean_change_prob": 0.5952,
+        "confidence": 0.5952,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0608,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": true,
+        "review_status": "pending",
+        "centroid": [
+          31.243756,
+          30.025906
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0006",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2445326,
+              30.0259614
+            ],
+            [
+              31.2445342,
+              30.0258712
+            ],
+            [
+              31.2461928,
+              30.0258934
+            ],
+            [
+              31.2461912,
+              30.0259836
+            ],
+            [
+              31.2445326,
+              30.0259614
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0006",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 1600.0,
+        "area_ha": 0.16,
+        "mean_change_prob": 0.6038,
+        "confidence": 0.6038,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0612,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.245363,
+          30.025927
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0007",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2518079,
+              30.0249756
+            ],
+            [
+              31.2518095,
+              30.0248854
+            ],
+            [
+              31.2548157,
+              30.0249254
+            ],
+            [
+              31.2548141,
+              30.0250156
+            ],
+            [
+              31.2518079,
+              30.0249756
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0007",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 2900.0,
+        "area_ha": 0.29,
+        "mean_change_prob": 0.7908,
+        "confidence": 0.7908,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0459,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.253312,
+          30.024951
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0008",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2549209,
+              30.0248365
+            ],
+            [
+              31.2549525,
+              30.0230324
+            ],
+            [
+              31.2550562,
+              30.0230338
+            ],
+            [
+              31.2550246,
+              30.0248379
+            ],
+            [
+              31.2549209,
+              30.0248365
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0008",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 2000.0,
+        "area_ha": 0.2,
+        "mean_change_prob": 0.6594,
+        "confidence": 0.6594,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0627,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.254989,
+          30.023935
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0009",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2515017,
+              30.0247009
+            ],
+            [
+              31.2515302,
+              30.0230772
+            ],
+            [
+              31.2516338,
+              30.0230786
+            ],
+            [
+              31.2516053,
+              30.0247023
+            ],
+            [
+              31.2515017,
+              30.0247009
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0009",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 1800.0,
+        "area_ha": 0.18,
+        "mean_change_prob": 0.6202,
+        "confidence": 0.6202,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0618,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.251568,
+          30.02389
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0010",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2518443,
+              30.022901
+            ],
+            [
+              31.2518459,
+              30.0228108
+            ],
+            [
+              31.254852,
+              30.0228507
+            ],
+            [
+              31.2548504,
+              30.0229409
+            ],
+            [
+              31.2518443,
+              30.022901
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0010",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 2900.0,
+        "area_ha": 0.29,
+        "mean_change_prob": 0.7845,
+        "confidence": 0.7845,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0421,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.253348,
+          30.022876
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0011",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                31.2609146,
+                30.0200438
+              ],
+              [
+                31.260913,
+                30.020134
+              ],
+              [
+                31.2610167,
+                30.0201353
+              ],
+              [
+                31.2610183,
+                30.0200451
+              ],
+              [
+                31.2609146,
+                30.0200438
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.2610151,
+                30.0202255
+              ],
+              [
+                31.2611188,
+                30.0202269
+              ],
+              [
+                31.2611203,
+                30.0201367
+              ],
+              [
+                31.2610167,
+                30.0201353
+              ],
+              [
+                31.2610151,
+                30.0202255
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.2612224,
+                30.0202283
+              ],
+              [
+                31.2611188,
+                30.0202269
+              ],
+              [
+                31.2611172,
+                30.0203171
+              ],
+              [
+                31.2612209,
+                30.0203185
+              ],
+              [
+                31.2612224,
+                30.0202283
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.2612209,
+                30.0203185
+              ],
+              [
+                31.2612177,
+                30.0204989
+              ],
+              [
+                31.2613214,
+                30.0205003
+              ],
+              [
+                31.2613245,
+                30.0203198
+              ],
+              [
+                31.2612209,
+                30.0203185
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.261604,
+                30.022128
+              ],
+              [
+                31.2616072,
+                30.0219476
+              ],
+              [
+                31.2617108,
+                30.021949
+              ],
+              [
+                31.2617281,
+                30.0209568
+              ],
+              [
+                31.2616245,
+                30.0209554
+              ],
+              [
+                31.2615271,
+                30.0205932
+              ],
+              [
+                31.2613214,
+                30.0205003
+              ],
+              [
+                31.2613182,
+                30.0206807
+              ],
+              [
+                31.2614219,
+                30.020682
+              ],
+              [
+                31.2614172,
+                30.0209526
+              ],
+              [
+                31.2615208,
+                30.020954
+              ],
+              [
+                31.2615161,
+                30.0212246
+              ],
+              [
+                31.2616197,
+                30.021226
+              ],
+              [
+                31.2616134,
+                30.0215868
+              ],
+              [
+                31.2615098,
+                30.0215854
+              ],
+              [
+                31.2615019,
+                30.0220365
+              ],
+              [
+                31.2613983,
+                30.0220351
+              ],
+              [
+                31.2613935,
+                30.0223057
+              ],
+              [
+                31.2614972,
+                30.0223071
+              ],
+              [
+                31.2615003,
+                30.0221267
+              ],
+              [
+                31.261604,
+                30.022128
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.261392,
+                30.0223959
+              ],
+              [
+                31.2613935,
+                30.0223057
+              ],
+              [
+                31.2612899,
+                30.0223043
+              ],
+              [
+                31.2612883,
+                30.0223945
+              ],
+              [
+                31.261392,
+                30.0223959
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0011",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 3700.0,
+        "area_ha": 0.37,
+        "mean_change_prob": 0.8005,
+        "confidence": 0.8005,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0442,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.260966,
+          30.02009
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0012",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2458464,
+              30.0220091
+            ],
+            [
+              31.245848,
+              30.0219189
+            ],
+            [
+              31.2488541,
+              30.0219589
+            ],
+            [
+              31.2488525,
+              30.0220491
+            ],
+            [
+              31.2458464,
+              30.0220091
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0012",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 2900.0,
+        "area_ha": 0.29,
+        "mean_change_prob": 0.7824,
+        "confidence": 0.7824,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0294,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": true,
+        "review_status": "pending",
+        "centroid": [
+          31.24735,
+          30.021984
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0013",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2455386,
+              30.0218245
+            ],
+            [
+              31.2455688,
+              30.0201107
+            ],
+            [
+              31.2456725,
+              30.0201121
+            ],
+            [
+              31.2456423,
+              30.0218259
+            ],
+            [
+              31.2455386,
+              30.0218245
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0013",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 1900.0,
+        "area_ha": 0.19,
+        "mean_change_prob": 0.6764,
+        "confidence": 0.6764,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0347,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": false,
+        "review_status": "not_sampled",
+        "centroid": [
+          31.245606,
+          30.020968
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0014",
+      "geometry": {
+        "type": "MultiPolygon",
+        "coordinates": [
+          [
+            [
+              [
+                31.2605016,
+                30.0199481
+              ],
+              [
+                31.2607089,
+                30.0199508
+              ],
+              [
+                31.2607104,
+                30.0198606
+              ],
+              [
+                31.2605031,
+                30.0198579
+              ],
+              [
+                31.2605016,
+                30.0199481
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.2608125,
+                30.0199522
+              ],
+              [
+                31.2607089,
+                30.0199508
+              ],
+              [
+                31.2607073,
+                30.020041
+              ],
+              [
+                31.260811,
+                30.0200424
+              ],
+              [
+                31.2608125,
+                30.0199522
+              ]
+            ]
+          ],
+          [
+            [
+              [
+                31.2577923,
+                30.0207242
+              ],
+              [
+                31.257896,
+                30.0207256
+              ],
+              [
+                31.2580059,
+                30.0203662
+              ],
+              [
+                31.2581096,
+                30.0203675
+              ],
+              [
+                31.2582164,
+                30.0201885
+              ],
+              [
+                31.2584237,
+                30.0201913
+              ],
+              [
+                31.2585305,
+                30.0200122
+              ],
+              [
+                31.2587378,
+                30.020015
+              ],
+              [
+                31.2588446,
+                30.0198359
+              ],
+              [
+                31.2591556,
+                30.01984
+              ],
+              [
+                31.2591572,
+                30.0197498
+              ],
+              [
+                31.2601937,
+                30.0197635
+              ],
+              [
+                31.2601922,
+                30.0198538
+              ],
+              [
+                31.2605031,
+                30.0198579
+              ],
+              [
+                31.2605047,
+                30.0197677
+              ],
+              [
+                31.2602974,
+                30.0197649
+              ],
+              [
+                31.260299,
+                30.0196747
+              ],
+              [
+                31.259677,
+                30.0196665
+              ],
+              [
+                31.2596786,
+                30.0195763
+              ],
+              [
+                31.259575,
+                30.0195749
+              ],
+              [
+                31.2595734,
+                30.0196651
+              ],
+              [
+                31.2589515,
+                30.0196569
+              ],
+              [
+                31.2589499,
+                30.0197471
+              ],
+              [
+                31.2587426,
+                30.0197443
+              ],
+              [
+                31.258741,
+                30.0198346
+              ],
+              [
+                31.2583248,
+                30.0199193
+              ],
+              [
+                31.2583232,
+                30.0200095
+              ],
+              [
+                31.2582196,
+                30.0200081
+              ],
+              [
+                31.258218,
+                30.0200983
+              ],
+              [
+                31.2581143,
+                30.0200969
+              ],
+              [
+                31.2581127,
+                30.0201871
+              ],
+              [
+                31.2579039,
+                30.0202746
+              ],
+              [
+                31.2579007,
+                30.020455
+              ],
+              [
+                31.2576918,
+                30.0205425
+              ],
+              [
+                31.2576871,
+                30.0208131
+              ],
+              [
+                31.2577907,
+                30.0208144
+              ],
+              [
+                31.2577923,
+                30.0207242
+              ]
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0014",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 4900.0,
+        "area_ha": 0.49,
+        "mean_change_prob": 0.8472,
+        "confidence": 0.8472,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0264,
+        "agreement": {
+          "n_sources": 2,
+          "score": 1.0,
+          "votes": {
+            "spectral_indices": true,
+            "sentinel1_sar": true
+          }
+        },
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false,
+        "review_status": "auto_accepted",
+        "centroid": [
+          31.260606,
+          30.019904
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0015",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2457793,
+              30.019933
+            ],
+            [
+              31.2457809,
+              30.0198428
+            ],
+            [
+              31.2488906,
+              30.0198843
+            ],
+            [
+              31.248889,
+              30.0199745
+            ],
+            [
+              31.2457793,
+              30.019933
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0015",
+        "analysis_id": "65a00b99425a",
+        "change_type": "urban_expansion",
+        "change_type_ar": "توسع عمراني",
+        "class_code": 1,
+        "color": [
+          230,
+          57,
+          70,
+          200
+        ],
+        "area_m2": 3000.0,
+        "area_ha": 0.3,
+        "mean_change_prob": 0.7509,
+        "confidence": 0.7509,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0462,
+        "agreement": {
+          "n_sources": 2,
+          "score": 0.0,
+          "votes": {
+            "spectral_indices": false,
+            "sentinel1_sar": false
+          }
+        },
+        "triage": "yellow",
+        "triage_reasons": [
+          "sources_disagree"
+        ],
+        "review_required": true,
+        "review_status": "pending",
+        "centroid": [
+          31.247335,
+          30.019909
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0016",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2429427,
+              30.0279252
+            ],
+            [
+              31.2429777,
+              30.0259407
+            ],
+            [
+              31.2462949,
+              30.025985
+            ],
+            [
+              31.2462599,
+              30.0279694
+            ],
+            [
+              31.2429427,
+              30.0279252
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0016",
+        "analysis_id": "65a00b99425a",
+        "change_type": "agri_to_urban",
+        "change_type_ar": "تعدي على أرض زراعية",
+        "class_code": 2,
+        "color": [
+          255,
+          140,
+          0,
+          220
+        ],
+        "area_m2": 70400.0,
+        "area_ha": 7.04,
+        "mean_change_prob": 0.9956,
+        "confidence": 0.9956,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0014,
+        "agreement": {
+          "n_sources": 2,
+          "score": 1.0,
+          "votes": {
+            "spectral_indices": true,
+            "sentinel1_sar": true
+          }
+        },
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false,
+        "review_status": "auto_accepted",
+        "centroid": [
+          31.244619,
+          30.026955
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0017",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2516022,
+              30.0248827
+            ],
+            [
+              31.251637,
+              30.0228982
+            ],
+            [
+              31.2549541,
+              30.0229422
+            ],
+            [
+              31.2549193,
+              30.0249267
+            ],
+            [
+              31.2516022,
+              30.0248827
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0017",
+        "analysis_id": "65a00b99425a",
+        "change_type": "agri_to_urban",
+        "change_type_ar": "تعدي على أرض زراعية",
+        "class_code": 2,
+        "color": [
+          255,
+          140,
+          0,
+          220
+        ],
+        "area_m2": 70400.0,
+        "area_ha": 7.04,
+        "mean_change_prob": 0.9959,
+        "confidence": 0.9959,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0012,
+        "agreement": {
+          "n_sources": 2,
+          "score": 1.0,
+          "votes": {
+            "spectral_indices": true,
+            "sentinel1_sar": true
+          }
+        },
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false,
+        "review_status": "auto_accepted",
+        "centroid": [
+          31.253278,
+          30.023912
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0018",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2456407,
+              30.0219161
+            ],
+            [
+              31.2456757,
+              30.0199317
+            ],
+            [
+              31.2489926,
+              30.0199758
+            ],
+            [
+              31.2489577,
+              30.0219603
+            ],
+            [
+              31.2456407,
+              30.0219161
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0018",
+        "analysis_id": "65a00b99425a",
+        "change_type": "agri_to_urban",
+        "change_type_ar": "تعدي على أرض زراعية",
+        "class_code": 2,
+        "color": [
+          255,
+          140,
+          0,
+          220
+        ],
+        "area_m2": 70400.0,
+        "area_ha": 7.04,
+        "mean_change_prob": 0.996,
+        "confidence": 0.996,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0011,
+        "agreement": {
+          "n_sources": 2,
+          "score": 1.0,
+          "votes": {
+            "spectral_indices": true,
+            "sentinel1_sar": true
+          }
+        },
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false,
+        "review_status": "auto_accepted",
+        "centroid": [
+          31.247317,
+          30.020946
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0019",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2590973,
+              30.0231776
+            ],
+            [
+              31.2590989,
+              30.0230874
+            ],
+            [
+              31.2587879,
+              30.0230833
+            ],
+            [
+              31.2587895,
+              30.0229931
+            ],
+            [
+              31.2585821,
+              30.0229903
+            ],
+            [
+              31.2584816,
+              30.0228085
+            ],
+            [
+              31.2582743,
+              30.0228058
+            ],
+            [
+              31.2582759,
+              30.0227156
+            ],
+            [
+              31.2581722,
+              30.0227142
+            ],
+            [
+              31.2581738,
+              30.022624
+            ],
+            [
+              31.2579681,
+              30.0225311
+            ],
+            [
+              31.2579712,
+              30.0223507
+            ],
+            [
+              31.2578676,
+              30.0223493
+            ],
+            [
+              31.2578707,
+              30.0221689
+            ],
+            [
+              31.2577671,
+              30.0221675
+            ],
+            [
+              31.2577702,
+              30.0219871
+            ],
+            [
+              31.2576666,
+              30.0219857
+            ],
+            [
+              31.2576729,
+              30.0216249
+            ],
+            [
+              31.2575692,
+              30.0216235
+            ],
+            [
+              31.2575771,
+              30.0211725
+            ],
+            [
+              31.2576808,
+              30.0211739
+            ],
+            [
+              31.2576855,
+              30.0209033
+            ],
+            [
+              31.2577892,
+              30.0209047
+            ],
+            [
+              31.2577923,
+              30.0207242
+            ],
+            [
+              31.257896,
+              30.0207256
+            ],
+            [
+              31.2580059,
+              30.0203662
+            ],
+            [
+              31.2581096,
+              30.0203675
+            ],
+            [
+              31.2582164,
+              30.0201885
+            ],
+            [
+              31.2584237,
+              30.0201913
+            ],
+            [
+              31.2585305,
+              30.0200122
+            ],
+            [
+              31.2587378,
+              30.020015
+            ],
+            [
+              31.2588446,
+              30.0198359
+            ],
+            [
+              31.2591556,
+              30.01984
+            ],
+            [
+              31.2591572,
+              30.0197498
+            ],
+            [
+              31.2601937,
+              30.0197635
+            ],
+            [
+              31.2601922,
+              30.0198538
+            ],
+            [
+              31.2605031,
+              30.0198579
+            ],
+            [
+              31.2605016,
+              30.0199481
+            ],
+            [
+              31.2609146,
+              30.0200438
+            ],
+            [
+              31.260913,
+              30.020134
+            ],
+            [
+              31.2610167,
+              30.0201353
+            ],
+            [
+              31.2610151,
+              30.0202255
+            ],
+            [
+              31.2612209,
+              30.0203185
+            ],
+            [
+              31.2612177,
+              30.0204989
+            ],
+            [
+              31.2613214,
+              30.0205003
+            ],
+            [
+              31.2613182,
+              30.0206807
+            ],
+            [
+              31.2614219,
+              30.020682
+            ],
+            [
+              31.2614172,
+              30.0209526
+            ],
+            [
+              31.2615208,
+              30.020954
+            ],
+            [
+              31.2615161,
+              30.0212246
+            ],
+            [
+              31.2616197,
+              30.021226
+            ],
+            [
+              31.2616134,
+              30.0215868
+            ],
+            [
+              31.2615098,
+              30.0215854
+            ],
+            [
+              31.2615019,
+              30.0220365
+            ],
+            [
+              31.2613983,
+              30.0220351
+            ],
+            [
+              31.2613935,
+              30.0223057
+            ],
+            [
+              31.2612899,
+              30.0223043
+            ],
+            [
+              31.2611799,
+              30.0226638
+            ],
+            [
+              31.2610763,
+              30.0226624
+            ],
+            [
+              31.2610747,
+              30.0227526
+            ],
+            [
+              31.260971,
+              30.0227512
+            ],
+            [
+              31.2608642,
+              30.0229303
+            ],
+            [
+              31.2606569,
+              30.0229275
+            ],
+            [
+              31.2606553,
+              30.0230177
+            ],
+            [
+              31.260448,
+              30.023015
+            ],
+            [
+              31.2604464,
+              30.0231052
+            ],
+            [
+              31.2602391,
+              30.0231025
+            ],
+            [
+              31.2602375,
+              30.0231927
+            ],
+            [
+              31.2590973,
+              30.0231776
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0019",
+        "analysis_id": "65a00b99425a",
+        "change_type": "flooding",
+        "change_type_ar": "غمر / فيضان (بعد مطر غزير)",
+        "class_code": 5,
+        "color": [
+          0,
+          119,
+          255,
+          210
+        ],
+        "area_m2": 115800.0,
+        "area_ha": 11.58,
+        "mean_change_prob": 0.9929,
+        "confidence": 0.9071,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0018,
+        "agreement": {
+          "n_sources": 1,
+          "score": 1.0,
+          "votes": {
+            "optical_mndwi": true
+          }
+        },
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false,
+        "review_status": "auto_accepted",
+        "centroid": [
+          31.259595,
+          30.021406
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "65a00b99425a-r0020",
+      "geometry": {
+        "type": "Polygon",
+        "coordinates": [
+          [
+            [
+              31.2368342,
+              30.0391214
+            ],
+            [
+              31.2368502,
+              30.0382194
+            ],
+            [
+              31.2370576,
+              30.0382222
+            ],
+            [
+              31.2370592,
+              30.038132
+            ],
+            [
+              31.2515735,
+              30.0383258
+            ],
+            [
+              31.251572,
+              30.038416
+            ],
+            [
+              31.2517793,
+              30.0384187
+            ],
+            [
+              31.2517761,
+              30.0385991
+            ],
+            [
+              31.2518798,
+              30.0386005
+            ],
+            [
+              31.2518703,
+              30.0391417
+            ],
+            [
+              31.251974,
+              30.0391431
+            ],
+            [
+              31.2519724,
+              30.0392333
+            ],
+            [
+              31.2370432,
+              30.039034
+            ],
+            [
+              31.2370416,
+              30.0391242
+            ],
+            [
+              31.2368342,
+              30.0391214
+            ]
+          ]
+        ]
+      },
+      "properties": {
+        "region_id": "65a00b99425a-r0020",
+        "analysis_id": "65a00b99425a",
+        "change_type": "coastal_erosion",
+        "change_type_ar": "تآكل ساحلي",
+        "class_code": 6,
+        "color": [
+          138,
+          43,
+          226,
+          220
+        ],
+        "area_m2": 144600.0,
+        "area_ha": 14.46,
+        "mean_change_prob": 0.9912,
+        "confidence": 0.9133,
+        "confidence_source": "model",
+        "uncertainty_std": 0.0017,
+        "agreement": {
+          "n_sources": 1,
+          "score": 1.0,
+          "votes": {
+            "optical_mndwi": true
+          }
+        },
+        "triage": "green",
+        "triage_reasons": [
+          "high_confidence"
+        ],
+        "review_required": false,
+        "review_status": "auto_accepted",
+        "centroid": [
+          31.244358,
+          30.038817
+        ]
+      }
+    }
+  ]
+}

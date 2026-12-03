@@ -1,0 +1,159 @@
+{
+ "entries": [
+  {
+   "id": "term-sentinel2",
+   "title": "Sentinel-2",
+   "category": "glossary",
+   "summary": "A pair of European Earth-observation satellites (Copernicus program). They photograph the land in many colours at up to 10 m per pixel and revisit the same place about every 5 days. The images are free.",
+   "keywords_ar": [
+    "سنتينل",
+    "ستالايت",
+    "قمر صناعي"
+   ],
+   "example_questions": [
+    "What is Sentinel-2?",
+    "يعني ايه Sentinel-2؟"
+   ]
+  },
+  {
+   "id": "term-cloud-cover",
+   "title": "Cloud cover",
+   "category": "glossary",
+   "summary": "The percentage of an image hidden by clouds. In 'Max cloud cover' you choose the highest cloud percentage you accept: lower means clearer images but fewer to choose from. If no images are found, raise the value or widen the dates.",
+   "keywords_ar": [
+    "السحاب",
+    "نسبة السحاب",
+    "غيوم",
+    "cloud"
+   ],
+   "example_questions": [
+    "What is max cloud cover?",
+    "يعني ايه Max cloud cover؟"
+   ]
+  },
+  {
+   "id": "term-confidence",
+   "title": "Confidence",
+   "category": "glossary",
+   "summary": "A score from 0% to 100% showing how strongly the model believes a detection is a real change. Higher is more reliable, but it is a score, not an exact probability. It decides whether a change is accepted automatically or marked Low confidence for you to check.",
+   "keywords_ar": [
+    "الثقة",
+    "نسبة الثقة",
+    "confidence",
+    "مدى التاكد"
+   ],
+   "example_questions": [
+    "What does confidence mean?",
+    "يعني ايه نسبة الثقة؟"
+   ]
+  },
+  {
+   "id": "term-status",
+   "title": "Change statuses",
+   "category": "glossary",
+   "summary": "Auto-accepted: confidence at or above the review threshold, accepted automatically. Low confidence: the model is unsure, so check it yourself. Confirmed: a person said it is real. Rejected: a person said it is not a real change.",
+   "keywords_ar": [
+    "حالة التغيير",
+    "auto accepted",
+    "low confidence",
+    "needs review",
+    "confirmed",
+    "rejected",
+    "مقبول",
+    "مرفوض",
+    "ثقة قليلة"
+   ],
+   "example_questions": [
+    "What does Low confidence mean?",
+    "What is the difference between Confirmed and Auto-accepted?",
+    "يعني ايه Low confidence؟",
+    "ايه الفرق بين Confirmed و Auto-accepted؟"
+   ]
+  },
+  {
+   "id": "term-before-after",
+   "title": "Before and After images",
+   "category": "glossary",
+   "summary": "Two satellite images of the same place at different dates. The Before image must be older. The model looks for what is different between them.",
+   "keywords_ar": [
+    "قبل",
+    "بعد",
+    "before",
+    "after",
+    "صورتين"
+   ],
+   "example_questions": [
+    "What is the before and after image?",
+    "يعني ايه Before و After؟"
+   ]
+  },
+  {
+   "id": "term-scan",
+   "title": "Scan or analysis",
+   "category": "glossary",
+   "summary": "One comparison of a Before and an After image for a region. A scan has a status (pending, processing, done or failed) and produces a list of changes.",
+   "keywords_ar": [
+    "scan",
+    "تحليل",
+    "سكان",
+    "عملية تحليل"
+   ],
+   "example_questions": [
+    "What is a scan?",
+    "يعني ايه Scan؟"
+   ]
+  },
+  {
+   "id": "term-simulated",
+   "title": "Simulated detections",
+   "category": "glossary",
+   "summary": "Placeholder results drawn by a test model when the real trained model is not connected. They do not reflect the images and must not be used for decisions. The map and the report label them as simulated.",
+   "keywords_ar": [
+    "محاكاة",
+    "simulated",
+    "وهمي",
+    "تجريبي",
+    "نتايج مش حقيقية"
+   ],
+   "example_questions": [
+    "What does 'Simulated detections' mean?",
+    "ليه مكتوب Simulated detections؟"
+   ]
+  },
+  {
+   "id": "term-bbox",
+   "title": "Bounding box (bbox)",
+   "category": "glossary",
+   "summary": "The four numbers that describe a rectangle on the map: west, south, east and north (min longitude, min latitude, max longitude, max latitude). When you draw a rectangle, the app computes them for you.",
+   "keywords_ar": [
+    "bbox",
+    "احداثيات",
+    "اربع ارقام",
+    "مستطيل",
+    "خط طول",
+    "دائرة عرض"
+   ],
+   "example_questions": [
+    "What is a bbox?",
+    "يعني ايه bbox؟"
+   ]
+  },
+  {
+   "id": "term-area-units",
+   "title": "Area units (m², hectare, km²)",
+   "category": "glossary",
+   "summary": "Changes are measured in square meters (m²) when small and hectares when larger. 1 hectare = 10,000 m². 1 km² = 100 hectares. Regions are measured in km².",
+   "keywords_ar": [
+    "هكتار",
+    "متر مربع",
+    "كيلومتر مربع",
+    "وحدات المساحة",
+    "فدان"
+   ],
+   "example_questions": [
+    "What is a hectare?",
+    "كام متر في الهكتار؟"
+   ]
+  }
+ ]
+}

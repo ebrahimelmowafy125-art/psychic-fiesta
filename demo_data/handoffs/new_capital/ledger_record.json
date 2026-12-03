@@ -1,0 +1,93 @@
+{
+  "record_id": "bf8aa808-baa1-4487-975c-15c7c198aef0",
+  "kind": "analysis",
+  "created_at": "2026-11-26T00:02:08+00:00",
+  "payload": {
+    "analysis_id": "751fef68514e",
+    "aoi_id": "new_capital",
+    "aoi_geometry_sha256": "96dab605fee0a2ee500391275694482449c057baa2af984e9f0475adc7107aa4",
+    "inputs": {
+      "before": {
+        "id": "S2A_MSIL2A_20190213T083041_R021_T36RUU_20201007T162234",
+        "datetime": "2019-02-13T08:30:41.024000+00:00",
+        "processing_baseline": "02.12",
+        "cloud_cover": 1.477888
+      },
+      "after": {
+        "id": "S2B_MSIL2A_20260211T082959_R021_T36RUU_20260211T124746",
+        "datetime": "2026-02-11T08:29:59.024000+00:00",
+        "processing_baseline": "05.12",
+        "cloud_cover": 0.024539
+      },
+      "sentinel1": {
+        "before": "S1B_IW_GRDH_1SDV_20190211T035155_20190211T035219_014893_01BCCD_rtc",
+        "after": "S1C_IW_GRDH_1SDV_20260210T035133_20260210T035209_006288_00CA38_rtc"
+      }
+    },
+    "periods": {
+      "before": "2019-01-01/2019-03-31",
+      "after": "2026-01-01/2026-03-31"
+    },
+    "model": {
+      "version": "earthsignal-cd-0.1.0-eg",
+      "threshold": 0.45,
+      "temperature": 1.1,
+      "normalization": {
+        "mode": "pif",
+        "invariant_pixels_pct": 0.4
+      },
+      "ensemble_size": 3,
+      "mc_samples": 4,
+      "weights_sha256": {
+        "cd_seed42.pt": "6041aff1ff22550e719dc87bb6074dcaa83272602d8c3dc1e39d9a721b0e7d8c",
+        "cd_seed0.pt": "c0d6c0e58f2a3f7611f34c59bee1e449fc67205ab3abba97c2110ee8343b02d3",
+        "cd_seed1.pt": "f2b6be27995e182bd15e873224fb7342f942663b225653f57694142367ce8ba3"
+      },
+      "water_model": "earthsignal-water-0.1.0",
+      "test_metrics": {
+        "precision": 0.493,
+        "recall": 0.5909,
+        "f1": 0.5375,
+        "iou": 0.3676,
+        "oa": 0.9475,
+        "kappa": 0.5099
+      }
+    },
+    "outputs_sha256": {
+      "regions.geojson": "0f3460db6d113817498dd33292f33bdf0ce7cfe62b1a3dfe7bc74c4420b4a65a",
+      "bounds.json": "e41950c2f4c5746abab2983ec36d5f223df6c1a07a8e557b6f266d2ffa846220",
+      "before.png": "0ac40387ab06cb808901df4b3caa5969b755ab8fed2ddca372a314d510ff032e",
+      "after.png": "db0f2290196b917b9a44bd8c74c761fb10add9f1b9026db5612319f8d7c50884",
+      "change_overlay.png": "11ec7df102360175b1ab32a00ee8fcc6510118607eae5b3a1e2bbde31d88acc6",
+      "prob_heatmap.png": "4f98bb0a7d3332fb49967d200386bd054e85c7485c15c258d692fc56498eba55",
+      "uncertainty.png": "4913f855ae1e3c58fa15b14b02d93a488f8d8d776b5044311e6c62ca8a6b6d74",
+      "change_prob.tif": "7a53954b2d9fb97ae796812313a0b65469cff8b760e4b0c8aef80514da7d0d36",
+      "change_class.tif": "bdbd0469053d827bef993cbae8c2e722256513c595be02b313c747d2820ad743",
+      "uncertainty_std.tif": "f9572e9de6a069044f00f60d1f8a0f9fefae43230cd3c17b06eb9f0356db6dee",
+      "source.tif": "6cf55193978ada10043460f74f88ea13029948980106ba7b8dc0f4ecd04ee290",
+      "parcels.geojson": "2ff953e6c84d3baa88ff9b86be6bc3948b75ab2ff6655b19e8aa8737bb43ac1a"
+    },
+    "result": {
+      "by_type": {
+        "urban_expansion": {
+          "n_regions": 41,
+          "area_ha": 1808.16,
+          "label_ar": "توسع عمراني"
+        },
+        "new_water_body": {
+          "n_regions": 1,
+          "area_ha": 0.96,
+          "label_ar": "مسطح مائي جديد"
+        }
+      },
+      "triage_counts": {
+        "green": 0,
+        "yellow": 1,
+        "red": 41
+      },
+      "changed_area_ha": 1809.12
+    }
+  },
+  "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+  "hash": "df4b25423fca71e04d08565e591ddef28683dba2d1d2c8510e8b078d95b79da1"
+}
